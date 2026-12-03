@@ -1,29 +1,37 @@
 #!/usr/bin/env python3
-"""One-Star Earth: An Alien's Verdict.
+"""Alien's Verdict — a one-star review of Earth, from an alien visitor.
 
-Writes a two-sentence one-star review of planet Earth, filed by a
-disappointed alien tourist, to /output/entry.txt (or
-$MAKEFUN_OUTPUT_DIR/entry.txt when that variable is set).
-
-Standard library only, deterministic, no network, no randomness.
-The review text is a fixed string literal below.
+Writes one fixed review line to /output/entry.txt.
+Standard library only. Deterministic: every run produces the same bytes.
 """
 
-import os
+from pathlib import Path
 
-ENTRY = (
-    "The safety card calmly instructs passengers to fit their own oxygen "
-    "masks first, as though falling from the sky were a normal part of the "
-    "stay. One star."
+OUTPUT_PATH = Path("/output/entry.txt")
+
+# The review is assembled from three named parts so each sentence
+# of the judgement reads on its own line of the source.
+OPENING = (
+    "The safety card calmly instructs passengers to fit "
+    "their own oxygen masks first, "
 )
+MIDDLE = "as though falling from the sky were a normal part of the stay. "
+RATING = "One star."
+
+
+def build_review() -> str:
+    """Assemble the full review text, with no trailing newline."""
+    return OPENING + MIDDLE + RATING
+
+
+def write_entry(text: str) -> None:
+    """Write the review bytes exactly as given, creating /output if needed."""
+    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT_PATH.write_text(text, encoding="utf-8")
 
 
 def main() -> None:
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(ENTRY)
+    write_entry(build_review())
 
 
 if __name__ == "__main__":
