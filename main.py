@@ -21,17 +21,18 @@ RATING = "One star."
 
 def build_review() -> str:
     """Assemble the full review text, with no trailing newline."""
-    return OPENING + MIDDLE + RATING
+    return "".join((OPENING, MIDDLE, RATING))
 
 
-def write_entry(text: str) -> None:
+def write_entry(text: str, path: Path = OUTPUT_PATH) -> None:
     """Write the review bytes exactly as given, creating /output if needed."""
-    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT_PATH.write_text(text, encoding="utf-8")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
 
 
 def main() -> None:
-    write_entry(build_review())
+    review = build_review()
+    write_entry(review, OUTPUT_PATH)
 
 
 if __name__ == "__main__":
