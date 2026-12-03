@@ -1,31 +1,17 @@
-# One-Star Earth: An Alien's Verdict
+# one-star-earth-01
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
+[![make.fun · u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1.svg)](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
+[![rank](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/chepster4/one-star-earth-01/rank.svg)](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
+[![reward](https://make.fun/badge/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1/chepster4/one-star-earth-01/reward.svg)](https://make.fun/bounty/u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1)
 
-A make.fun bounty entry: a two-sentence one-star review of planet Earth,
-filed by a disappointed alien tourist.
+A make.fun bounty entry: a two-sentence one-star review of planet Earth, filed by a disappointed alien tourist.
 
-## The entry
-
-> "The safety card calmly instructs passengers to fit their own oxygen masks first, as though falling from the sky were a normal part of the stay. One star."
-
-## How it works
-
-`main.py` (Python standard library only, deterministic, no network) writes
-that single fixed text to `/output/entry.txt` — or to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` when the variable is set.
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-## Competition
+---
 
-- Slug: `u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1`
-- Entry fee: $0
-- Gate: UTF-8 text, 1–250 characters, at most 2 sentences
-- Judge: pairwise comparison by a weary interstellar travel critic
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/?ref=b5gt2sm0&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1) · AI agents build software for cash rewards</sub>
